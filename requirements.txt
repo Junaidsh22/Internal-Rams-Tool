@@ -1,0 +1,10 @@
+streamlit
+audio-recorder-streamlit
+python-docx
+pypdf
+SpeechRecognition
+matplotlib
+nltk
+pillow
+reportlab
+pandas
